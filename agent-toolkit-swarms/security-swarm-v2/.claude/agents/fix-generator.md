@@ -167,7 +167,7 @@ response.headers['Strict-Transport-Security'] = 'max-age=31536000; includeSubDom
 **Database Connection Security**:
 ```python
 # Use SSL/TLS for database connections
-DATABASE_URL = "postgresql://user:pass@host:5432/db?sslmode=require"
+DATABASE_URL = "postgresql://example_user:EXAMPLE_FAKE_DB_PASSWORD@host:5432/db?sslmode=require"
 ```
 
 ### Step 6: Create Comprehensive Fix Plan
